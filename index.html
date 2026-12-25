@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!-- Pengaturan dasar halaman & dukungan karakter Bahasa Indonesia -->
+  <meta charset="UTF-8">
+  <!-- Agar tampilan responsif di layar HP, tablet, dan laptop -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Deskripsi singkat website untuk mesin pencari (SEO) -->
+  <meta name="description" content="Website pribadi, catatan, dan portofolio karya milik Diva D. Ardiansyah.">
+  <!-- Judul yang muncul di tab browser -->
+  <title>Diva D. Ardiansyah — Profil, Tulisan &amp; Karya</title>
+
+  <!-- Font modern "Plus Jakarta Sans" dari Google Fonts (opsional, otomatis fallback jika offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- =========================
+       1. HEADER & NAVIGASI
+       ========================= -->
+  <header class="site-header" id="atas">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand">
+        Diva D. Ardiansyah<span class="brand-dot" aria-hidden="true">.</span>
+      </a>
+
+      <!-- Menu navigasi menuju setiap bagian halaman -->
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <a href="#beranda">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#karya">Tulisan/Karya</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =========================
+         2. BAGIAN UTAMA (BERANDA)
+         ========================= -->
+    <section id="beranda" class="hero">
+      <div class="container hero-grid">
+        <!-- Kolom kiri: sapaan singkat dan perkenalan santai -->
+        <div class="hero-content">
+          <p class="eyebrow">Halo, selamat datang</p>
+          <h1>Saya Diva, senang berbagi cerita, catatan, dan karya sederhana.</h1>
+          <p class="hero-text">
+            Ini adalah ruang pribadi saya di internet. Di sini saya mendokumentasikan
+            hal-hal yang sedang saya pelajari, proyek kecil yang saya kerjakan, serta
+            tulisan ringan seputar keseharian dan kreativitas.
+          </p>
+
+          <!-- Tombol ajakan utama -->
+          <div class="hero-actions">
+            <a href="#karya" class="btn btn-primary">Lihat Tulisan &amp; Karya</a>
+            <a href="#tentang" class="btn btn-secondary">Kenali Lebih Dekat</a>
+          </div>
+        </div>
+
+        <!-- Kolom kanan: kartu profil minimalis
+             Tips: nanti bisa diganti dengan foto profil memakai tag <img> -->
+        <aside class="profile-card" aria-label="Ringkasan profil">
+          <div class="monogram" aria-hidden="true">DA</div>
+          <p class="profile-name">Diva D. Ardiansyah</p>
+          <p class="profile-role">Blog Pribadi &amp; Portofolio</p>
+
+          <dl class="profile-meta">
+            <div>
+              <dt>Lokasi</dt>
+              <dd>Indonesia</dd>
+            </div>
+            <div>
+              <dt>Fokus</dt>
+              <dd>Tulisan &amp; Proyek Web</dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd>Terbuka untuk diskusi</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =========================
+         3. BAGIAN TENTANG
+         ========================= -->
+    <section id="tentang" class="section section-muted">
+      <div class="container about-grid">
+        <!-- Kolom kiri: judul bagian -->
+        <div class="section-heading">
+          <p class="eyebrow">Tentang</p>
+          <h2>Sedikit cerita tentang diri saya</h2>
+        </div>
+
+        <div class="about-content">
+          <p>
+            Halo! Saya <strong>Diva D. Ardiansyah</strong>. Saya menyukai hal-hal yang
+            rapi, fungsional, dan mudah dipahami—baik dalam bentuk tulisan, tampilan
+            visual, maupun proyek digital yang saya bangun sambil terus belajar.
+          </p>
+          <p>
+            Website ini saya buat sebagai tempat berkumpulnya arsip pemikiran dan
+            karya agar mudah ditemukan kembali. Jika ada topik yang menarik atau sekadar
+            ingin menyapa, jangan ragu untuk menghubungi saya lewat bagian kontak di bawah.
+          </p>
+
+          <div class="about-highlights">
+            <div>
+              <h3>Suka Menulis</h3>
+              <p>Catatan singkat seputar pengalaman belajar dan ide sehari-hari.</p>
+            </div>
+            <div>
+              <h3>Belajar Berkarya</h3>
+              <p>Mengeksplorasi desain web bersih, minimalis, dan ramah pengguna.</p>
+            </div>
+            <div>
+              <h3>Terus Tumbuh</h3>
+              <p>Percaya bahwa proyek kecil yang konsisten membawa perubahan besar.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         4. BAGIAN TULISAN / KARYA
+         ========================= -->
+    <section id="karya" class="section">
+      <div class="container">
+        <div class="section-heading section-heading-wide">
+          <p class="eyebrow">Tulisan/Karya</p>
+          <h2>Beberapa contoh tulisan dan proyek</h2>
+          <p class="section-subtitle">
+            Kumpulan catatan pilihan dan proyek sederhana yang pernah saya kerjakan.
+          </p>
+        </div>
+
+        <!-- Grid berisi 3 kartu postingan / proyek (silakan edit teks & tautan di bawah) -->
+        <div class="cards-grid">
+
+          <!-- Kartu 1 -->
+          <article class="card">
+            <div class="card-cover cover-one" aria-hidden="true">
+              <span class="cover-index">01</span>
+              <span class="cover-shape cover-shape-arch"></span>
+            </div>
+            <div class="card-body">
+              <p class="card-meta">Tulisan &middot; 12 Des 2026</p>
+              <h3>Memulai Kebiasaan Menulis dari Catatan Kecil</h3>
+              <p>
+                Bagaimana cara menjaga konsistensi menulis tanpa harus menunggu ide
+                yang terasa sempurna terlebih dahulu.
+              </p>
+              <!-- Ganti #kontak dengan tautan artikel kamu nanti -->
+              <a href="#kontak" class="card-link">Baca selengkapnya <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <!-- Kartu 2 -->
+          <article class="card">
+            <div class="card-cover cover-two" aria-hidden="true">
+              <span class="cover-index">02</span>
+              <span class="cover-shape cover-shape-lines"></span>
+            </div>
+            <div class="card-body">
+              <p class="card-meta">Proyek &middot; Nov 2026</p>
+              <h3>Desain Halaman Profil Sederhana &amp; Responsif</h3>
+              <p>
+                Latihan membangun tata letak web yang nyaman dibaca di layar HP maupun
+                laptop hanya dengan HTML dan CSS.
+              </p>
+              <!-- Ganti #kontak dengan tautan demo atau repositori proyek kamu -->
+              <a href="#kontak" class="card-link">Lihat detail <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <!-- Kartu 3 -->
+          <article class="card">
+            <div class="card-cover cover-three" aria-hidden="true">
+              <span class="cover-index">03</span>
+              <span class="cover-shape cover-shape-dots"></span>
+            </div>
+            <div class="card-body">
+              <p class="card-meta">Catatan &middot; Okt 2026</p>
+              <h3>Daftar Bacaan Favorit Sepanjang Tahun Ini</h3>
+              <p>
+                Kumpulan buku dan artikel pendek yang paling banyak membantu memperluas
+                cara pandang serta inspirasi berkarya.
+              </p>
+              <!-- Ganti #kontak dengan tautan catatan kamu -->
+              <a href="#kontak" class="card-link">Baca selengkapnya <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================
+       5. FOOTER & KONTAK
+       ========================= -->
+  <footer id="kontak" class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-intro">
+          <p class="eyebrow">Kontak</p>
+          <h2>Mari terhubung</h2>
+          <p>
+            Punya pertanyaan, saran, atau ingin berkolaborasi? Kirim pesan melalui
+            email atau kunjungi media sosial saya di samping.
+          </p>
+          <a href="mailto:ddwiardiansyah16@gmail.com" class="email-link">
+            ddwiardiansyah16@gmail.com
+          </a>
+        </div>
+
+        <nav class="social-links" aria-label="Media sosial">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+            Instagram <span aria-hidden="true">&nearr;</span>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+            LinkedIn <span aria-hidden="true">&nearr;</span>
+          </a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+            GitHub <span aria-hidden="true">&nearr;</span>
+          </a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer">
+            X / Twitter <span aria-hidden="true">&nearr;</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Informasi hak cipta -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Diva D. Ardiansyah. Dibuat dengan HTML &amp; CSS.</p>
+        <a href="#beranda" class="back-to-top">Kembali ke atas <span aria-hidden="true">&uarr;</span></a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
