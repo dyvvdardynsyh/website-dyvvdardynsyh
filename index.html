@@ -6,16 +6,16 @@
   <!-- Agar tampilan responsif di layar HP, tablet, dan laptop -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Deskripsi singkat website untuk mesin pencari (SEO) -->
-  <meta name="description" content="Website pribadi, catatan, dan portofolio karya milik Diva D. Ardiansyah.">
+  <meta name="description" content="Website pribadi, profil, serta minat dan hobi milik Diva D. Ardiansyah.">
   <!-- Judul yang muncul di tab browser -->
-  <title>Diva D. Ardiansyah — Profil, Tulisan &amp; Karya</title>
+  <title>Diva D. Ardiansyah — Profil, Minat &amp; Hobi</title>
 
   <!-- Font modern "Plus Jakarta Sans" dari Google Fonts (opsional, otomatis fallback jika offline) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-
+  <!-- Menghubungkan file HTML ini dengan file gaya style.css -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -33,12 +33,13 @@
       <nav class="site-nav" aria-label="Navigasi utama">
         <a href="#beranda">Beranda</a>
         <a href="#tentang">Tentang</a>
-        <a href="#karya">Tulisan/Karya</a>
+        <a href="#hobi">Minat &amp; Hobi</a>
         <a href="#kontak">Kontak</a>
       </nav>
     </div>
   </header>
 
+  <!-- Konten utama halaman -->
   <main>
 
     <!-- =========================
@@ -49,35 +50,35 @@
         <!-- Kolom kiri: sapaan singkat dan perkenalan santai -->
         <div class="hero-content">
           <p class="eyebrow">Halo, selamat datang</p>
-          <h1>Saya Diva, senang berbagi cerita, catatan, dan karya sederhana.</h1>
+          <h1>Saya Diva, senang mengenal hal baru dan berbagi cerita.</h1>
           <p class="hero-text">
-            Ini adalah ruang pribadi saya di internet. Di sini saya mendokumentasikan
-            hal-hal yang sedang saya pelajari, proyek kecil yang saya kerjakan, serta
-            tulisan ringan seputar keseharian dan kreativitas.
+            Ini adalah ruang pribadi saya di internet. Di sini saya memperkenalkan
+            diri serta berbagi beberapa minat, hobi, dan hal-hal kecil yang menemani
+            keseharian saya.
           </p>
 
           <!-- Tombol ajakan utama -->
           <div class="hero-actions">
-            <a href="#karya" class="btn btn-primary">Lihat Tulisan &amp; Karya</a>
+            <a href="#hobi" class="btn btn-primary">Lihat Minat &amp; Hobi</a>
             <a href="#tentang" class="btn btn-secondary">Kenali Lebih Dekat</a>
           </div>
         </div>
 
         <!-- Kolom kanan: kartu profil minimalis
-             Tips: nanti bisa diganti dengan foto profil memakai tag <img> -->
+             -->
         <aside class="profile-card" aria-label="Ringkasan profil">
           <div class="monogram" aria-hidden="true">DA</div>
           <p class="profile-name">Diva D. Ardiansyah</p>
-          <p class="profile-role">Blog Pribadi &amp; Portofolio</p>
+          <p class="profile-role">Profil Pribadi</p>
 
           <dl class="profile-meta">
             <div>
               <dt>Lokasi</dt>
-              <dd>Indonesia</dd>
+              <dd>Kuningan, Jawa Barat</dd>
             </div>
             <div>
               <dt>Fokus</dt>
-              <dd>Tulisan &amp; Proyek Web</dd>
+              <dd>Belajar &amp; Berkarya</dd>
             </div>
             <div>
               <dt>Status</dt>
@@ -99,6 +100,7 @@
           <h2>Sedikit cerita tentang diri saya</h2>
         </div>
 
+        <!-- Kolom kanan: deskripsi diri singkat -->
         <div class="about-content">
           <p>
             Halo! Saya <strong>Diva D. Ardiansyah</strong>. Saya menyukai hal-hal yang
@@ -106,11 +108,12 @@
             visual, maupun proyek digital yang saya bangun sambil terus belajar.
           </p>
           <p>
-            Website ini saya buat sebagai tempat berkumpulnya arsip pemikiran dan
-            karya agar mudah ditemukan kembali. Jika ada topik yang menarik atau sekadar
+            Website ini saya buat sebagai ruang sederhana untuk memperkenalkan diri dan
+            merangkum hal-hal yang saya sukai. Jika punya minat yang sama atau sekadar
             ingin menyapa, jangan ragu untuk menghubungi saya lewat bagian kontak di bawah.
           </p>
 
+          <!-- Poin ringkas (mudah diedit sesuai hobi, pendidikan, atau keahlian) -->
           <div class="about-highlights">
             <div>
               <h3>Suka Menulis</h3>
@@ -130,72 +133,75 @@
     </section>
 
     <!-- =========================
-         4. BAGIAN TULISAN / KARYA
+         4. BAGIAN MINAT & HOBI
          ========================= -->
-    <section id="karya" class="section">
+    <section id="hobi" class="section">
       <div class="container">
         <div class="section-heading section-heading-wide">
-          <p class="eyebrow">Tulisan/Karya</p>
-          <h2>Beberapa contoh tulisan dan proyek</h2>
+          <p class="eyebrow">Minat &amp; Hobi</p>
+          <h2>Hal-hal yang saya sukai di waktu luang</h2>
           <p class="section-subtitle">
-            Kumpulan catatan pilihan dan proyek sederhana yang pernah saya kerjakan.
+            Beberapa ketertarikan yang sering menemani keseharian dan memberi semangat baru.
           </p>
         </div>
 
-        <!-- Grid berisi 3 kartu postingan / proyek (silakan edit teks & tautan di bawah) -->
+        <!-- Grid berisi 3 kartu minat & hobi -->
         <div class="cards-grid">
 
-          <!-- Kartu 1 -->
+          <!-- Kartu 1: Musik -->
           <article class="card">
-            <div class="card-cover cover-one" aria-hidden="true">
+            <div class="card-cover cover-one">
+              <img src="images/music.jpeg" alt="Suasana mendengarkan musik dengan piringan hitam, headphone, dan gitar" class="cover-img">
               <span class="cover-index">01</span>
-              <span class="cover-shape cover-shape-arch"></span>
             </div>
             <div class="card-body">
-              <p class="card-meta">Tulisan &middot; 12 Des 2026</p>
-              <h3>Memulai Kebiasaan Menulis dari Catatan Kecil</h3>
+              <p class="card-meta">Hobi &middot; Musik</p>
+              <h3>Mendengarkan Musik</h3>
               <p>
-                Bagaimana cara menjaga konsistensi menulis tanpa harus menunggu ide
-                yang terasa sempurna terlebih dahulu.
+                Menikmati beragam genre sesuai suasana hati—mulai dari rock yang
+                bertenaga, R&amp;B yang santai, lagu indie yang hangat, hingga rap
+                dengan lirik tajam.
               </p>
-              <!-- Ganti #kontak dengan tautan artikel kamu nanti -->
-              <a href="#kontak" class="card-link">Baca selengkapnya <span aria-hidden="true">&rarr;</span></a>
+              <!-- Tautan menuju bagian kontak -->
+              <a href="#kontak" class="card-link">Tukar playlist <span aria-hidden="true">&rarr;</span></a>
             </div>
           </article>
 
-          <!-- Kartu 2 -->
+          <!-- Kartu 2: Game -->
           <article class="card">
-            <div class="card-cover cover-two" aria-hidden="true">
+            <div class="card-cover cover-two">
+              <img src="images/game.jpeg" alt="Papan catur, buku sudoku, dan smartphone yang menampilkan game Mobile Legends" class="cover-img">
               <span class="cover-index">02</span>
-              <span class="cover-shape cover-shape-lines"></span>
             </div>
             <div class="card-body">
-              <p class="card-meta">Proyek &middot; Nov 2026</p>
-              <h3>Desain Halaman Profil Sederhana &amp; Responsif</h3>
+              <p class="card-meta">Hobi &middot; Game</p>
+              <h3>Bermain Game &amp; Strategi</h3>
               <p>
-                Latihan membangun tata letak web yang nyaman dibaca di layar HP maupun
-                laptop hanya dengan HTML dan CSS.
+                Mengisi waktu luang dengan game online seperti Mobile Legends untuk
+                seru-seruan, lalu beralih ke catur dan sudoku saat ingin mengasah
+                fokus dan strategi.
               </p>
-              <!-- Ganti #kontak dengan tautan demo atau repositori proyek kamu -->
-              <a href="#kontak" class="card-link">Lihat detail <span aria-hidden="true">&rarr;</span></a>
+              <!-- Tautan menuju bagian kontak -->
+              <a href="#kontak" class="card-link">Ajak mabar <span aria-hidden="true">&rarr;</span></a>
             </div>
           </article>
 
-          <!-- Kartu 3 -->
+          <!-- Kartu 3: Hewan Peliharaan -->
           <article class="card">
-            <div class="card-cover cover-three" aria-hidden="true">
+            <div class="card-cover cover-three">
+              <img src="images/gecko.jpeg" alt="Leopard gecko peliharaan di meja kayu" class="cover-img">
               <span class="cover-index">03</span>
-              <span class="cover-shape cover-shape-dots"></span>
             </div>
             <div class="card-body">
-              <p class="card-meta">Catatan &middot; Okt 2026</p>
-              <h3>Daftar Bacaan Favorit Sepanjang Tahun Ini</h3>
+              <p class="card-meta">Hobi &middot; Hewan</p>
+              <h3>Memelihara Hewan &amp; Gecko</h3>
               <p>
-                Kumpulan buku dan artikel pendek yang paling banyak membantu memperluas
-                cara pandang serta inspirasi berkarya.
+                Senang merawat hewan peliharaan gecko—mulai dari
+                memperhatikan pola warna, menjaga kenyamanan kandangnya, hingga
+                mengamati kebiasaannya sehari-hari.
               </p>
-              <!-- Ganti #kontak dengan tautan catatan kamu -->
-              <a href="#kontak" class="card-link">Baca selengkapnya <span aria-hidden="true">&rarr;</span></a>
+              <!-- Tautan menuju bagian kontak -->
+              <a href="#kontak" class="card-link">Ngobrol soal gecko <span aria-hidden="true">&rarr;</span></a>
             </div>
           </article>
 
@@ -218,23 +224,18 @@
             Punya pertanyaan, saran, atau ingin berkolaborasi? Kirim pesan melalui
             email atau kunjungi media sosial saya di samping.
           </p>
+          <!-- Ganti alamat email di bawah ini dengan email asli kamu -->
           <a href="mailto:ddwiardiansyah16@gmail.com" class="email-link">
             ddwiardiansyah16@gmail.com
           </a>
         </div>
 
+        <!-- Tautan media sosial (ganti URL dengan akun asli kamu) -->
         <nav class="social-links" aria-label="Media sosial">
-          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.instagram.com/dyvv_16?bqrl=MXYxeXBtcnp0M3k2aA%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">
             Instagram <span aria-hidden="true">&nearr;</span>
-          </a>
-          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
-            LinkedIn <span aria-hidden="true">&nearr;</span>
-          </a>
-          <a href="https://github.com" target="_blank" rel="noopener noreferrer">
-            GitHub <span aria-hidden="true">&nearr;</span>
-          </a>
-          <a href="https://x.com" target="_blank" rel="noopener noreferrer">
-            X / Twitter <span aria-hidden="true">&nearr;</span>
+          <a href="https://open.spotify.com/user/31462pujrhfoy3qikiqmhr6hmifm?si=e39978f415f44bc5" target="_blank" rel="noopener noreferrer">
+            Spotify <span aria-hidden="true">&nearr;</span>
           </a>
         </nav>
       </div>

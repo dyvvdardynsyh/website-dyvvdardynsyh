@@ -350,7 +350,7 @@ a:focus-visible {
 }
 
 /* =====================================================
-   4. BAGIAN TULISAN / KARYA (3 KARTU)
+   4. BAGIAN MINAT & HOBI (3 KARTU)
    ===================================================== */
 .cards-grid {
   display: grid;
@@ -374,7 +374,7 @@ a:focus-visible {
   border-color: var(--accent-border);
 }
 
-/* Sampul ilustratif minimalis dengan CSS murni (tanpa perlu gambar eksternal) */
+/* Sampul gambar kartu (proporsi 16:10, seragam untuk semua foto) */
 .card-cover {
   position: relative;
   aspect-ratio: 16 / 10;
@@ -398,6 +398,23 @@ a:focus-visible {
   background: linear-gradient(135deg, #f7f4ff 0%, #eeeaf6 100%);
 }
 
+/* Foto memenuhi kotak kartu tanpa tertarik / gepeng */
+.cover-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 1;
+  transition: transform 0.35s ease;
+}
+
+/* Efek zoom halus saat kartu disentuh kursor */
+.card:hover .cover-img {
+  transform: scale(1.04);
+}
+
 .cover-index {
   position: relative;
   z-index: 2;
@@ -405,68 +422,12 @@ a:focus-visible {
   font-weight: 700;
   letter-spacing: 0.06em;
   color: var(--accent);
-  background-color: rgba(255, 255, 255, 0.85);
+  background-color: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
   border: 1px solid var(--accent-border);
   padding: 0.25rem 0.65rem;
   border-radius: 999px;
-}
-
-/* Bentuk geometris dekoratif tipis di tiap kartu */
-.cover-shape {
-  position: absolute;
-  pointer-events: none;
-}
-
-.cover-shape-arch {
-  width: 132px;
-  height: 150px;
-  right: 18px;
-  bottom: -40px;
-  border-radius: 999px 999px 0 0;
-  background-color: rgba(108, 71, 255, 0.14);
-  border: 1px solid rgba(108, 71, 255, 0.2);
-}
-
-.cover-shape-lines {
-  width: 145px;
-  height: 92px;
-  right: 18px;
-  bottom: 18px;
-  border-radius: 12px;
-  background: rgba(255, 255, 255, 0.72);
-  border: 1px solid rgba(29, 27, 44, 0.08);
-  box-shadow: 0 10px 24px -16px rgba(29, 27, 44, 0.2);
-}
-
-.cover-shape-lines::before,
-.cover-shape-lines::after {
-  content: "";
-  position: absolute;
-  left: 16px;
-  height: 8px;
-  border-radius: 999px;
-}
-
-.cover-shape-lines::before {
-  top: 24px;
-  width: 72px;
-  background-color: rgba(108, 71, 255, 0.35);
-}
-
-.cover-shape-lines::after {
-  top: 44px;
-  width: 108px;
-  background-color: rgba(29, 27, 44, 0.1);
-  box-shadow: 0 18px 0 rgba(29, 27, 44, 0.07);
-}
-
-.cover-shape-dots {
-  width: 120px;
-  height: 120px;
-  right: -12px;
-  bottom: -24px;
-  border-radius: 50%;
-  border: 24px solid rgba(108, 71, 255, 0.12);
 }
 
 /* Isi teks kartu */
@@ -671,6 +632,7 @@ a:focus-visible {
   }
 }
 
+/* Menghormati pengaturan aksesibilitas pengguna jika animasi dikurangi */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -679,6 +641,7 @@ a:focus-visible {
   .btn,
   .card,
   .card-link,
+  .cover-img,
   .site-nav a,
   .social-links a {
     transition: none;
